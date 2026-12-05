@@ -1,0 +1,126 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Aero Runner Sneakers",
+      "category": "shoes",
+      "price": 3499,
+      "emoji": "👟",
+      "color": "#FF5A5F",
+      "desc": "Light mesh trainers for daily runs."
+    },
+    {
+      "id": 2,
+      "name": "Pulse Wireless Earbuds",
+      "category": "audio",
+      "price": 2299,
+      "emoji": "🎧",
+      "color": "#2EC4B6",
+      "desc": "24h battery, noise reduction."
+    },
+    {
+      "id": 3,
+      "name": "Nimbus Smart Watch",
+      "category": "wearables",
+      "price": 4999,
+      "emoji": "⌚",
+      "color": "#7C5CFF",
+      "desc": "Heart-rate, GPS and sleep tracking."
+    },
+    {
+      "id": 4,
+      "name": "Terra Backpack 25L",
+      "category": "bags",
+      "price": 1899,
+      "emoji": "🎒",
+      "color": "#F4A261",
+      "desc": "Water-resistant with laptop sleeve."
+    },
+    {
+      "id": 5,
+      "name": "Lumen Desk Lamp",
+      "category": "home",
+      "price": 1299,
+      "emoji": "💡",
+      "color": "#FFD166",
+      "desc": "Dimmable LED with USB charging."
+    },
+    {
+      "id": 6,
+      "name": "Orbit Mechanical Keyboard",
+      "category": "tech",
+      "price": 3999,
+      "emoji": "⌨️",
+      "color": "#4D96FF",
+      "desc": "Hot-swappable tactile switches."
+    },
+    {
+      "id": 7,
+      "name": "Drift Sunglasses",
+      "category": "accessories",
+      "price": 999,
+      "emoji": "🕶️",
+      "color": "#1A1446",
+      "desc": "Polarised UV400 lenses."
+    },
+    {
+      "id": 8,
+      "name": "Brew Coffee Press",
+      "category": "home",
+      "price": 1499,
+      "emoji": "☕",
+      "color": "#B5835A",
+      "desc": "Double-wall steel, 600 ml."
+    }
+  ],
+  "orders": [
+    {
+      "id": 1796474339568,
+      "items": [
+        {
+          "id": 1,
+          "name": "Aero Runner Sneakers",
+          "category": "shoes",
+          "price": 3499,
+          "emoji": "👟",
+          "color": "#FF5A5F",
+          "desc": "Light mesh trainers for daily runs.",
+          "qty": 1
+        }
+      ],
+      "total": 3499
+    },
+    {
+      "id": 1796474345530,
+      "items": [
+        {
+          "id": 1,
+          "name": "Aero Runner Sneakers",
+          "category": "shoes",
+          "price": 3499,
+          "emoji": "👟",
+          "color": "#FF5A5F",
+          "desc": "Light mesh trainers for daily runs.",
+          "qty": 1
+        }
+      ],
+      "total": 3499
+    },
+    {
+      "id": 1796474357306,
+      "items": [
+        {
+          "id": 1,
+          "name": "Aero Runner Sneakers",
+          "category": "shoes",
+          "price": 3499,
+          "emoji": "👟",
+          "color": "#FF5A5F",
+          "desc": "Light mesh trainers for daily runs.",
+          "qty": 1
+        }
+      ],
+      "total": 3499
+    }
+  ]
+}

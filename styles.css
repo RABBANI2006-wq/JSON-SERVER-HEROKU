@@ -1,0 +1,21 @@
+:root{--bg:#F2F0FF;--ink:#1A1446;--acc:#FF5A5F;--mint:#2EC4B6}
+*{box-sizing:border-box}body{margin:0;font-family:Sora,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;gap:16px;align-items:center;padding:16px 5vw;position:sticky;top:0;background:var(--bg);z-index:5}
+header h1{margin:0;font-size:22px;flex:0 0 auto}header input{flex:1}
+input{padding:10px 14px;border:2px solid var(--ink);border-radius:12px;font:inherit;background:#fff}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:10px 16px;background:var(--ink);color:#fff}
+button:hover{background:var(--acc)}button:focus-visible,input:focus-visible{outline:3px solid var(--mint)}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 5vw;min-height:380px}
+.hero h2{font-size:clamp(32px,5vw,58px);margin:0 0 12px;line-height:1.05;font-weight:800}.three{height:380px}
+.cats{display:flex;gap:8px;flex-wrap:wrap;padding:12px 5vw}.cats button{background:#fff;color:var(--ink)}.cats .on{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px;padding:12px 5vw 100px}
+.card{background:#fff;border-radius:20px;padding:16px;transition:transform .15s;box-shadow:0 10px 30px #1a144622}
+.thumb{height:140px;border-radius:14px;display:grid;place-items:center;font-size:64px}.card p{font-size:14px;opacity:.75}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cart{position:fixed;right:16px;top:70px;width:320px;max-height:70vh;overflow:auto;background:#fff;padding:16px;border-radius:16px;box-shadow:0 10px 40px #1a144655;z-index:9;display:grid;gap:10px}
+.chat{position:fixed;right:20px;bottom:20px;z-index:10}.fab{background:var(--acc);box-shadow:0 6px 20px #0003}
+.chatbox{width:300px;background:#fff;border-radius:16px;padding:12px;margin-bottom:10px;box-shadow:0 10px 40px #1a144655}
+.msgs{height:220px;overflow:auto;display:grid;gap:6px;align-content:start;margin-bottom:8px}
+.bot,.me{padding:8px 12px;border-radius:12px;font-size:14px;max-width:85%}.bot{background:var(--bg)}.me{background:var(--mint);justify-self:end}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.three{height:260px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
